@@ -20,7 +20,7 @@
     "@types/node": "^18.11.19",
     "chai": "^4.3.7",
     "characterset": "^2.0.0",
-    "mocha": "^10.2.0",
+    "mocha": "^12.0.3",
     "node-fetch": "^3.3.0",
     "prettier": "^3.3.3",
     "ts-loader": "^9.4.2",
